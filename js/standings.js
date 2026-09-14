@@ -158,7 +158,7 @@ function toNum(val) {
 }
 
 // Matches needed before Rating takes over as the ranking criterion
-var RATING_THRESHOLD = 5;
+var RATING_THRESHOLD = 4;
 
 // ---------- Render table ----------
 // Sheet columns:
