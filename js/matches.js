@@ -82,7 +82,7 @@ function setupProfileForm(session) {
 function renderMainSection() {
   const grp = GROUPS[currentPlayer.group_name] || { emoji:'🎾', label: currentPlayer.group_name, color:'#C9A84C' };
 
-  document.getElementById('heroSubtitle').textContent = 'Season 2 · Your matches & availability';
+  document.getElementById('heroSubtitle').textContent = 'Season 1 2027 · Your matches & availability';
   document.getElementById('userGreeting').textContent = 'Hey, ' + currentPlayer.name + '!';
 
   const badge = document.getElementById('userGroupBadge');
